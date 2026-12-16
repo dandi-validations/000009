@@ -1,0 +1,208 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-16 02:35:57,957 [    INFO] Validating 173 files
+2026-12-16 02:36:09,763 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:36:09,781 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:36:09,789 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:36:09,882 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:36:09,968 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:36:10,340 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:36:10,352 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:36:10,522 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:36:11,076 [    INFO] [1/173] sub-anm00260487/sub-anm00260487_ses-20170627T093639_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:36:11,077 [    INFO] [2/173] sub-anm00260487/sub-anm00260487_ses-20170627T093624_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:36:11,477 [    INFO] [3/173] sub-anm323953/sub-anm323953_ses-20170520T190049_behavior+icephys+ogen.nwb: 4 issues
+2026-12-16 02:36:11,481 [    INFO] [4/173] sub-anm323953/sub-anm323953_ses-20170520T184837_behavior+icephys+ogen.nwb: 4 issues
+2026-12-16 02:36:11,487 [    INFO] [5/173] sub-anm323953/sub-anm323953_ses-20170520T190350_behavior+icephys+ogen.nwb: 4 issues
+2026-12-16 02:36:11,824 [    INFO] [6/173] sub-anm323953/sub-anm323953_ses-20170520T190247_behavior+icephys+ogen.nwb: 4 issues
+2026-12-16 02:36:11,966 [    INFO] [7/173] sub-anm323953/sub-anm323953_ses-20170520T190618_behavior+icephys+ogen.nwb: 4 issues
+2026-12-16 02:36:12,193 [    INFO] [8/173] sub-anm323953/sub-anm323953_ses-20170520T185647_behavior+icephys+ogen.nwb: 4 issues
+2026-12-16 02:36:14,167 [    INFO] [9/173] sub-anm00260487/sub-anm00260487_ses-20170627T093646_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:36:14,837 [    INFO] [10/173] sub-anm00260487/sub-anm00260487_ses-20170627T093650_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:36:14,990 [    INFO] [11/173] sub-anm00260487/sub-anm00260487_ses-20170627T093637_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:36:15,263 [    INFO] [12/173] sub-anm00260487/sub-anm00260487_ses-20170627T093627_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:36:15,674 [    INFO] [13/173] sub-anm00260487/sub-anm00260487_ses-20170627T093632_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:36:15,707 [    INFO] [14/173] sub-anm00260487/sub-anm00260487_ses-20170627T093648_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:36:15,843 [    INFO] [15/173] sub-anm00260487/sub-anm00260487_ses-20170627T093634_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:36:15,914 [    INFO] [16/173] sub-anm00260487/sub-anm00260487_ses-20170627T093629_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:36:17,688 [    INFO] [17/173] sub-anm00260487/sub-anm00260487_ses-20170627T093642_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:36:19,289 [    INFO] [18/173] sub-anm00264944/sub-anm00264944_ses-20170627T094102_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:36:19,339 [    INFO] [19/173] sub-anm322808/sub-anm322808_ses-20170520T193233_behavior+icephys+ogen.nwb: 4 issues
+2026-12-16 02:36:19,648 [    INFO] [20/173] sub-anm322808/sub-anm322808_ses-20170520T192910_behavior+icephys+ogen.nwb: 4 issues
+2026-12-16 02:36:19,728 [    INFO] [21/173] sub-anm322808/sub-anm322808_ses-20170520T192529_behavior+icephys+ogen.nwb: 4 issues
+2026-12-16 02:36:20,259 [    INFO] [22/173] sub-anm322808/sub-anm322808_ses-20170520T193012_behavior+icephys+ogen.nwb: 4 issues
+2026-12-16 02:36:20,385 [    INFO] [23/173] sub-anm322808/sub-anm322808_ses-20170520T192714_behavior+icephys+ogen.nwb: 4 issues
+2026-12-16 02:36:20,905 [    INFO] [24/173] sub-anm322808/sub-anm322808_ses-20170520T193115_behavior+icephys+ogen.nwb: 4 issues
+2026-12-16 02:36:20,910 [    INFO] [25/173] sub-anm00264944/sub-anm00264944_ses-20170627T094111_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:36:22,557 [    INFO] [26/173] sub-anm00264944/sub-anm00264944_ses-20170627T094119_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:36:22,874 [    INFO] [27/173] sub-anm00264944/sub-anm00264944_ses-20170627T094106_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:36:23,247 [    INFO] [28/173] sub-anm00264944/sub-anm00264944_ses-20170627T094108_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:36:23,323 [    INFO] [29/173] sub-anm00313111/sub-anm00313111_ses-20170627T094216_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:36:23,604 [    INFO] [30/173] sub-anm00313111/sub-anm00313111_ses-20170627T094224_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:36:23,685 [    INFO] [31/173] sub-anm00313111/sub-anm00313111_ses-20170627T094213_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:36:24,253 [    INFO] [32/173] sub-anm00313111/sub-anm00313111_ses-20170627T094206_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:36:24,520 [    INFO] [33/173] sub-anm00313111/sub-anm00313111_ses-20170627T094219_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:36:25,982 [    INFO] [34/173] sub-anm00313111/sub-anm00313111_ses-20170627T094208_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:36:26,128 [    INFO] [35/173] sub-anm00279338/sub-anm00279338_ses-20170627T094133_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:36:26,703 [    INFO] [36/173] sub-anm00279338/sub-anm00279338_ses-20170627T094137_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:36:26,886 [    INFO] [37/173] sub-anm00279338/sub-anm00279338_ses-20170627T094145_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:36:26,953 [    INFO] [38/173] sub-anm00322805/sub-anm00322805_ses-20170627T094238_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:36:27,551 [    INFO] [39/173] sub-anm00322805/sub-anm00322805_ses-20170627T094232_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:36:27,752 [    INFO] [40/173] sub-anm00322805/sub-anm00322805_ses-20170627T094229_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:36:28,168 [    INFO] [41/173] sub-anm00279338/sub-anm00279338_ses-20170627T094139_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:36:29,083 [    INFO] [42/173] sub-anm00322805/sub-anm00322805_ses-20170627T094226_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:36:29,186 [    INFO] [43/173] sub-anm00322805/sub-anm00322805_ses-20170627T094241_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:36:29,979 [    INFO] [44/173] sub-anm00264941/sub-anm00264941_ses-20170627T093958_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:36:31,500 [    INFO] [45/173] sub-anm00260488/sub-anm00260488_ses-20170627T093701_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:36:31,674 [    INFO] [46/173] sub-anm00260488/sub-anm00260488_ses-20170627T093707_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:36:31,815 [    INFO] [47/173] sub-anm00260488/sub-anm00260488_ses-20170627T093657_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:36:31,915 [    INFO] [48/173] sub-anm00260488/sub-anm00260488_ses-20170627T093710_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:36:32,000 [    INFO] [49/173] sub-anm00260488/sub-anm00260488_ses-20170627T093653_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:36:32,513 [    INFO] [50/173] sub-anm00260488/sub-anm00260488_ses-20170627T093655_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:36:33,985 [    INFO] [51/173] sub-anm300476/sub-anm300476_ses-20170520T184357_behavior+icephys+ogen.nwb: 4 issues
+2026-12-16 02:36:34,486 [    INFO] [52/173] sub-anm300476/sub-anm300476_ses-20170520T184255_behavior+icephys+ogen.nwb: 4 issues
+2026-12-16 02:36:35,558 [    INFO] [53/173] sub-anm00242747/sub-anm00242747_ses-20170627T093622_ecephys.nwb: 10 issues
+2026-12-16 02:36:35,895 [    INFO] [54/173] sub-anm00242747/sub-anm00242747_ses-20170627T093613_ecephys.nwb: 10 issues
+2026-12-16 02:36:36,235 [    INFO] [55/173] sub-anm300476/sub-anm300476_ses-20170520T184727_behavior+icephys+ogen.nwb: 4 issues
+2026-12-16 02:36:36,241 [    INFO] [56/173] sub-anm300476/sub-anm300476_ses-20170520T184445_behavior+icephys+ogen.nwb: 4 issues
+2026-12-16 02:36:36,718 [    INFO] [57/173] sub-anm300476/sub-anm300476_ses-20170520T183518_behavior+icephys+ogen.nwb: 5 issues
+2026-12-16 02:36:36,935 [    INFO] [58/173] sub-anm300476/sub-anm300476_ses-20170520T182859_behavior+icephys+ogen.nwb: 4 issues
+2026-12-16 02:36:37,792 [    INFO] [59/173] sub-anm00242747/sub-anm00242747_ses-20170627T093609_ecephys.nwb: 10 issues
+2026-12-16 02:36:37,907 [    INFO] [60/173] sub-anm00242747/sub-anm00242747_ses-20170627T093618_ecephys.nwb: 10 issues
+2026-12-16 02:36:38,894 [    INFO] [61/173] sub-anm00242747/sub-anm00242747_ses-20170627T093614_ecephys.nwb: 10 issues
+2026-12-16 02:36:39,674 [    INFO] [62/173] sub-anm00242747/sub-anm00242747_ses-20170627T093620_ecephys.nwb: 10 issues
+2026-12-16 02:36:39,698 [    INFO] [63/173] sub-anm00242747/sub-anm00242747_ses-20170627T093605_ecephys.nwb: 10 issues
+2026-12-16 02:36:40,257 [    INFO] [64/173] sub-anm00267975/sub-anm00267975_ses-20170627T094121_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:36:40,364 [    INFO] [65/173] sub-anm00267975/sub-anm00267975_ses-20170627T094128_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:36:40,548 [    INFO] [66/173] sub-anm00267975/sub-anm00267975_ses-20170627T094123_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:36:40,724 [    INFO] [67/173] sub-anm00267975/sub-anm00267975_ses-20170627T094130_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:36:41,280 [    INFO] [68/173] sub-anm00267975/sub-anm00267975_ses-20170627T094125_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:36:42,374 [    INFO] [69/173] sub-anm00267975/sub-anm00267975_ses-20170627T094132_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:36:42,941 [    INFO] [70/173] sub-anm00237800/sub-anm00237800_ses-20170627T093538_ecephys.nwb: 10 issues
+2026-12-16 02:36:43,046 [    INFO] [71/173] sub-anm00237800/sub-anm00237800_ses-20170627T093536_ecephys.nwb: 10 issues
+2026-12-16 02:36:43,465 [    INFO] [72/173] sub-anm00237800/sub-anm00237800_ses-20170627T093540_ecephys.nwb: 10 issues
+2026-12-16 02:36:43,700 [    INFO] [73/173] sub-anm00237800/sub-anm00237800_ses-20170627T093542_ecephys.nwb: 10 issues
+2026-12-16 02:36:43,813 [    INFO] [74/173] sub-anm00237800/sub-anm00237800_ses-20170627T093548_ecephys.nwb: 10 issues
+2026-12-16 02:36:45,609 [    INFO] [75/173] sub-anm324791/sub-anm324791_ses-20170520T191500_behavior+icephys+ogen.nwb: 4 issues
+2026-12-16 02:36:45,958 [    INFO] [76/173] sub-anm324791/sub-anm324791_ses-20170520T192447_behavior+icephys+ogen.nwb: 4 issues
+2026-12-16 02:36:47,040 [    INFO] [77/173] sub-anm00261335/sub-anm00261335_ses-20170627T093839_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:36:47,183 [    INFO] [78/173] sub-anm324791/sub-anm324791_ses-20170520T191239_behavior+icephys+ogen.nwb: 4 issues
+2026-12-16 02:36:47,424 [    INFO] [79/173] sub-anm00261335/sub-anm00261335_ses-20170627T093811_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:36:47,521 [    INFO] [80/173] sub-anm324791/sub-anm324791_ses-20170520T191415_behavior+icephys+ogen.nwb: 4 issues
+2026-12-16 02:36:47,852 [    INFO] [81/173] sub-anm324791/sub-anm324791_ses-20170520T192113_behavior+icephys+ogen.nwb: 4 issues
+2026-12-16 02:36:48,270 [    INFO] [82/173] sub-anm324791/sub-anm324791_ses-20170520T191805_behavior+icephys+ogen.nwb: 4 issues
+2026-12-16 02:36:48,886 [    INFO] [83/173] sub-anm00261335/sub-anm00261335_ses-20170627T093844_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:36:49,496 [    INFO] [84/173] sub-anm00261335/sub-anm00261335_ses-20170627T093823_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:36:50,479 [    INFO] [85/173] sub-anm00261335/sub-anm00261335_ses-20170627T093854_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:36:50,779 [    INFO] [86/173] sub-anm00261335/sub-anm00261335_ses-20170627T093829_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:36:51,132 [    INFO] [87/173] sub-anm00261335/sub-anm00261335_ses-20170627T093858_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:36:51,363 [    INFO] [88/173] sub-anm00261335/sub-anm00261335_ses-20170627T093819_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:36:51,541 [    INFO] [89/173] sub-anm00260491/sub-anm00260491_ses-20170627T093734_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:36:51,949 [    INFO] [90/173] sub-anm00261335/sub-anm00261335_ses-20170627T093841_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:36:52,046 [    INFO] [91/173] sub-anm00260491/sub-anm00260491_ses-20170627T093731_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:36:52,868 [    INFO] [92/173] sub-anm00260491/sub-anm00260491_ses-20170627T093744_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:36:54,302 [    INFO] [93/173] sub-anm00261336/sub-anm00261336_ses-20170627T093909_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:36:54,501 [    INFO] [94/173] sub-anm00261336/sub-anm00261336_ses-20170627T093934_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:36:54,655 [    INFO] [95/173] sub-anm00261336/sub-anm00261336_ses-20170627T093903_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:36:54,928 [    INFO] [96/173] sub-anm00261336/sub-anm00261336_ses-20170627T093938_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:36:55,040 [    INFO] [97/173] sub-anm00261336/sub-anm00261336_ses-20170627T093946_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:36:55,706 [    INFO] [98/173] sub-anm00264943/sub-anm00264943_ses-20170627T094016_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:36:55,888 [    INFO] [99/173] sub-anm00261336/sub-anm00261336_ses-20170627T093926_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:36:56,602 [    INFO] [100/173] sub-anm00264943/sub-anm00264943_ses-20170627T094054_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:36:57,677 [    INFO] [101/173] sub-anm00264943/sub-anm00264943_ses-20170627T094041_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:36:58,026 [    INFO] [102/173] sub-anm00264943/sub-anm00264943_ses-20170627T094049_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:36:58,375 [    INFO] [103/173] sub-anm00264943/sub-anm00264943_ses-20170627T094033_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:36:58,479 [    INFO] [104/173] sub-anm00264943/sub-anm00264943_ses-20170627T094019_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:36:58,573 [    INFO] [105/173] sub-anm00264943/sub-anm00264943_ses-20170627T094051_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:36:59,025 [    INFO] [106/173] sub-anm00264943/sub-anm00264943_ses-20170627T094028_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:36:59,297 [    INFO] [107/173] sub-anm00264943/sub-anm00264943_ses-20170627T094100_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:37:00,028 [    INFO] [108/173] sub-anm00264943/sub-anm00264943_ses-20170627T094056_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:37:01,162 [    INFO] [109/173] sub-anm00264943/sub-anm00264943_ses-20170627T094037_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:37:01,454 [    INFO] [110/173] sub-anm00234218/sub-anm00234218_ses-20170627T093528_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:37:01,662 [    INFO] [111/173] sub-anm00234218/sub-anm00234218_ses-20170627T093532_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:37:01,851 [    INFO] [112/173] sub-anm00234218/sub-anm00234218_ses-20170627T093525_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:37:02,000 [    INFO] [113/173] sub-anm00234218/sub-anm00234218_ses-20170627T093521_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:37:02,281 [    INFO] [114/173] sub-anm00260490/sub-anm00260490_ses-20170627T093718_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:37:02,621 [    INFO] [115/173] sub-anm00260490/sub-anm00260490_ses-20170627T093729_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:37:03,265 [    INFO] [116/173] sub-anm00260490/sub-anm00260490_ses-20170627T093727_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:37:04,430 [    INFO] [117/173] sub-anm00260490/sub-anm00260490_ses-20170627T093716_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:37:04,728 [    INFO] [118/173] sub-anm00260490/sub-anm00260490_ses-20170627T093723_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:37:04,956 [    INFO] [119/173] sub-anm00260490/sub-anm00260490_ses-20170627T093725_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:37:05,036 [    INFO] [120/173] sub-anm00260490/sub-anm00260490_ses-20170627T093714_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:37:05,264 [    INFO] [121/173] sub-anm00261334/sub-anm00261334_ses-20170627T093801_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:37:05,294 [    INFO] [122/173] sub-anm00261334/sub-anm00261334_ses-20170627T093755_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:37:06,452 [    INFO] [123/173] sub-anm00261334/sub-anm00261334_ses-20170627T093757_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:37:06,645 [    INFO] [124/173] sub-anm00261334/sub-anm00261334_ses-20170627T093751_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:37:07,887 [    INFO] [125/173] sub-anm00261334/sub-anm00261334_ses-20170627T093747_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:37:07,993 [    INFO] [126/173] sub-anm00323634/sub-anm00323634_ses-20170627T094314_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:37:08,333 [    INFO] [127/173] sub-anm00323634/sub-anm00323634_ses-20170627T094316_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:37:08,348 [    INFO] [128/173] sub-anm00323634/sub-anm00323634_ses-20170627T094322_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:37:08,373 [    INFO] [129/173] sub-anm00323634/sub-anm00323634_ses-20170627T094311_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:37:08,849 [    INFO] [130/173] sub-anm00323634/sub-anm00323634_ses-20170627T094318_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:37:11,293 [    INFO] [131/173] sub-anm323951/sub-anm323951_ses-20170520T185302_behavior+icephys+ogen.nwb: 4 issues
+2026-12-16 02:37:11,554 [    INFO] [132/173] sub-anm00239123/sub-anm00239123_ses-20170627T093549_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:37:11,667 [    INFO] [133/173] sub-anm00239123/sub-anm00239123_ses-20170627T093552_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:37:11,858 [    INFO] [134/173] sub-anm323951/sub-anm323951_ses-20170520T191036_behavior+icephys+ogen.nwb: 4 issues
+2026-12-16 02:37:12,171 [    INFO] [135/173] sub-anm323951/sub-anm323951_ses-20170520T185157_behavior+icephys+ogen.nwb: 4 issues
+2026-12-16 02:37:12,231 [    INFO] [136/173] sub-anm00239123/sub-anm00239123_ses-20170627T093555_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:37:12,532 [    INFO] [137/173] sub-anm323951/sub-anm323951_ses-20170520T190909_behavior+icephys+ogen.nwb: 4 issues
+2026-12-16 02:37:12,848 [    INFO] [138/173] sub-anm323951/sub-anm323951_ses-20170520T185417_behavior+icephys+ogen.nwb: 4 issues
+2026-12-16 02:37:14,611 [    INFO] [139/173] sub-anm00313106/sub-anm00313106_ses-20170627T094204_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:37:14,613 [    INFO] [140/173] sub-anm00313106/sub-anm00313106_ses-20170627T094151_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:37:15,427 [    INFO] [141/173] sub-anm00313106/sub-anm00313106_ses-20170627T094159_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:37:15,475 [    INFO] [142/173] sub-anm00313106/sub-anm00313106_ses-20170627T094153_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:37:15,833 [    INFO] [143/173] sub-anm00313106/sub-anm00313106_ses-20170627T094148_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:37:16,185 [    INFO] [144/173] sub-anm00322807/sub-anm00322807_ses-20170627T094245_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:37:16,229 [    INFO] [145/173] sub-anm00322807/sub-anm00322807_ses-20170627T094255_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:37:16,317 [    INFO] [146/173] sub-anm00322807/sub-anm00322807_ses-20170627T094308_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:37:17,948 [    INFO] [147/173] sub-anm00322807/sub-anm00322807_ses-20170627T094257_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:37:18,097 [    INFO] [148/173] sub-anm00322807/sub-anm00322807_ses-20170627T094251_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:37:18,594 [    INFO] [149/173] sub-anm00322807/sub-anm00322807_ses-20170627T094307_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:37:19,026 [    INFO] [150/173] sub-anm00322807/sub-anm00322807_ses-20170627T094249_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:37:19,067 [    INFO] [151/173] sub-anm00322807/sub-anm00322807_ses-20170627T094303_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:37:19,522 [    INFO] [152/173] sub-anm00229329/sub-anm00229329_ses-20170627T093510_ecephys.nwb: 10 issues
+2026-12-16 02:37:19,741 [    INFO] [153/173] sub-anm00229329/sub-anm00229329_ses-20170627T093500_ecephys.nwb: 10 issues
+2026-12-16 02:37:19,821 [    INFO] [154/173] sub-anm00229329/sub-anm00229329_ses-20170627T093506_ecephys.nwb: 10 issues
+2026-12-16 02:37:21,317 [    INFO] [155/173] sub-anm00229329/sub-anm00229329_ses-20170627T093456_ecephys.nwb: 10 issues
+2026-12-16 02:37:22,951 [    INFO] [156/173] sub-anm324792/sub-anm324792_ses-20170520T193731_behavior+icephys+ogen.nwb: 4 issues
+2026-12-16 02:37:23,150 [    INFO] [157/173] sub-anm324792/sub-anm324792_ses-20170520T193436_behavior+icephys+ogen.nwb: 4 issues
+2026-12-16 02:37:23,687 [    INFO] [158/173] sub-anm324792/sub-anm324792_ses-20170520T193909_behavior+icephys+ogen.nwb: 4 issues
+2026-12-16 02:37:23,938 [    INFO] [159/173] sub-anm324792/sub-anm324792_ses-20170520T193555_behavior+icephys+ogen.nwb: 4 issues
+2026-12-16 02:37:23,985 [    INFO] [160/173] sub-anm323952/sub-anm323952_ses-20170520T184934_behavior+icephys+ogen.nwb: 4 issues
+2026-12-16 02:37:24,310 [    INFO] [161/173] sub-anm323952/sub-anm323952_ses-20170520T190713_behavior+icephys+ogen.nwb: 4 issues
+2026-12-16 02:37:24,326 [    INFO] [162/173] sub-anm323952/sub-anm323952_ses-20170520T190810_behavior+icephys+ogen.nwb: 4 issues
+2026-12-16 02:37:24,499 [    INFO] [163/173] sub-anm00229327/sub-anm00229327_ses-20170627T093445_ecephys.nwb: 10 issues
+2026-12-16 02:37:26,011 [    INFO] [164/173] sub-anm00229327/sub-anm00229327_ses-20170627T093438_ecephys.nwb: 10 issues
+2026-12-16 02:37:26,855 [    INFO] [165/173] sub-anm00229327/sub-anm00229327_ses-20170627T093452_ecephys.nwb: 10 issues
+2026-12-16 02:37:27,009 [    INFO] [166/173] sub-anm00229327/sub-anm00229327_ses-20170627T093449_ecephys.nwb: 10 issues
+2026-12-16 02:37:27,332 [    INFO] [167/173] sub-anm00264942/sub-anm00264942_ses-20170627T094005_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:37:27,518 [    INFO] [168/173] sub-anm00229327/sub-anm00229327_ses-20170627T093442_ecephys.nwb: 10 issues
+2026-12-16 02:37:27,581 [    INFO] [169/173] sub-anm00264942/sub-anm00264942_ses-20170627T094001_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:37:27,593 [    INFO] [170/173] sub-anm00264942/sub-anm00264942_ses-20170627T094011_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:37:27,740 [    INFO] [171/173] sub-anm00264942/sub-anm00264942_ses-20170627T094007_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:37:29,207 [    INFO] [172/173] sub-anm00264942/sub-anm00264942_ses-20170627T094004_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:37:29,876 [    INFO] [173/173] sub-anm00264942/sub-anm00264942_ses-20170627T094013_ecephys+ogen.nwb: 11 issues
+2026-12-16 02:37:31,307 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 1804
+By severity:
+  ERROR: 1132
+  WARNING: 499
+  INFO: 173
+By validator:
+  pynwb: 822
+  nwbinspector: 809
+  dandi: 173
+By standard:
+  NWB: 822
+  N/A: 809
+  DANDI-LAYOUT: 173
+2026-12-16 02:37:31,309 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.16-02.35.55Z-3791.log
+2026-12-16 02:37:32,123 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.16-02.37.32Z-42337.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
